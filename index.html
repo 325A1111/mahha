@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- ===== META: 基本設定 ===== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ===== SEO: meta基本設定 ===== -->
+  <title>マッハテンバイヤー | 日本全国のポケモンカード買取を独占するプロ集団</title>
+  <meta name="description" content="マッハテンバイヤーは全国のポケモンカードを独占する買取のプロフェッショナル集団です。圧倒的な機動力と資金力で市場を席巻し、カードショップとの激戦を制します。伝説を築く仲間を募集中。">
+  <meta name="keywords" content="ポケモンカード,買取,マッハテンバイヤー,高価買取,カードショップ,求人,スピード買取">
+  <meta name="author" content="マッハテンバイヤー運営事務局">
+  <link rel="canonical" href="https://example.com/mach-tenbuyer/">
+
+  <!-- ===== SEO: OGP (SNS共有用) ===== -->
+  <meta property="og:title" content="マッハテンバイヤー | 全国ポケモンカード独占買取プロジェクト">
+  <meta property="og:description" content="カードショップとの闘い、圧倒的な速度。伝説のカード買取集団「マッハテンバイヤー」の挑戦。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/mach-tenbuyer/">
+  <meta property="og:image" content="https://muraimuneaki.net/urayama/images/rec/66.jpg">
+  <meta property="og:site_name" content="マッハテンバイヤー">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== SEO: 構造化データ (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "マッハテンバイヤー",
+    "description": "全国のポケモンカードを独占する買取専門集団",
+    "url": "https://example.com/mach-tenbuyer/"
+  }
+  </script>
+
+  <!-- ===== STYLE: CSS変数定義 ===== -->
+  <style>
+    :root {
+      --color-primary: #1e88e5;
+      --color-primary-dark: #1565c0;
+      --color-accent: #00acc1;
+      --color-text: #1a2b3c;
+      --color-text-sub: #4a6580;
+      --color-white: #ffffff;
+      --bg-body: #f4f8fc;
+      --bg-section-alt: #e8f4fd;
+      --color-footer: #1a2b3c;
+      --shadow: 0 10px 30px rgba(30, 136, 229, 0.15);
+      --font-main: 'Helvetica Neue', Arial, 'Yu Gothic', sans-serif;
+    }
+
+    /* ===== STYLE: リセット・共通 ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background-color: var(--bg-body); color: var(--color-text); font-family: var(--font-main); line-height: 1.8; }
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    h1, h2, h3 { color: var(--color-text); margin-bottom: 20px; font-weight: 700; }
+    h1 { font-size: 3rem; line-height: 1.2; }
+    h2 { font-size: 2.2rem; text-align: center; margin-bottom: 60px; position: relative; }
+    h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--color-primary); margin: 20px auto 0; border-radius: 2px; }
+    section { padding: 80px 20px; }
+    img { max-width: 100%; height: auto; border-radius: 12px; }
+    .btn { display: inline-block; padding: 18px 45px; background: var(--color-primary); color: #fff; text-decoration: none; border-radius: 8px; font-weight: bold; transition: all 0.3s ease; border: none; cursor: pointer; text-align: center; }
+    .btn:hover { background: var(--color-primary-dark); transform: translateY(-3px); box-shadow: 0 5px 15px rgba(30,136,229,0.3); }
+
+    /* ===== STYLE: ナビゲーション ===== */
+    header { background: var(--color-white); padding: 20px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    .nav-links { display: flex; gap: 30px; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--color-text); font-weight: 600; transition: color 0.3s; }
+    .nav-links a:hover { color: var(--color-primary); }
+    .hamburger { display: none; cursor: pointer; font-size: 24px; color: var(--color-primary); }
+
+    /* ===== STYLE: ヒーローセクション ===== */
+    .hero { background: linear-gradient(135deg, #1565c0, #1e88e5); color: #fff; text-align: center; padding: 160px 20px; }
+    .hero h1, .hero p { color: #fff; }
+    .hero p { font-size: 1.25rem; margin-bottom: 40px; opacity: 0.9; max-width: 700px; margin: 0 auto 40px; }
+
+    /* ===== STYLE: 各セクション共通 ===== */
+    .bg-alt { background-color: var(--bg-section-alt); }
+    .bg-white { background-color: var(--color-white); }
+    
+    /* ===== STYLE: カード・グリッド ===== */
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    .card { background: var(--color-white); padding: 40px; border-radius: 12px; box-shadow: var(--shadow); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-10px); }
+    .card h3 { color: var(--color-primary); }
+
+    /* ===== STYLE: フォーム ===== */
+    .form-container { max-width: 600px; margin: 0 auto; background: var(--color-white); padding: 40px; border-radius: 12px; box-shadow: var(--shadow); }
+    .form-group { margin-bottom: 20px; }
+    input, textarea { width: 100%; padding: 15px; border: 1px solid #d1d9e6; border-radius: 6px; font-size: 1rem; color: #000; }
+    input:focus, textarea:focus { outline: none; border-color: var(--color-primary); }
+
+    /* ===== STYLE: フッター ===== */
+    footer { background: var(--color-footer); color: #fff; padding: 60px 20px; text-align: center; }
+
+    /* ===== STYLE: レスポンシブ (タブレット) ===== */
+    @media (max-width: 1023px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ===== STYLE: レスポンシブ (スマホ) ===== */
+    @media (max-width: 767px) {
+      h1 { font-size: 2rem; }
+      .grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; width: 100%; background: #fff; padding: 20px; gap: 20px; border-top: 1px solid #eee; z-index: 999; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== SECTION: ナビゲーションバー ===== -->
+  <header>
+    <nav class="container">
+      <div class="logo"><strong>MACH-TENBUYER</strong></div>
+      <div class="hamburger" id="hamburger">☰</div>
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about">概要</a></li>
+        <li><a href="#features">強み</a></li>
+        <li><a href="#recruit">採用</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== SECTION: ヒーロー ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1>ポケモンカード買取の<br>頂点を目指す猛者たちへ</h1>
+        <p>全国の市場を席巻する圧倒的スピード。伝説のカード買取集団「マッハテンバイヤー」の挑戦が今、始まる。</p>
+        <a href="#contact" class="btn">今すぐ応募する</a>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: About / 概要 ===== -->
+    <section id="about" class="bg-white">
+      <div class="container">
+        <h2>About Us</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto; color: var(--color-text-sub);">マッハテンバイヤーは、単なる買取業者ではありません。私たちは、ポケモンカード市場における「独占」を目指す精鋭集団です。流通するすべてのカードを我々の手元に集めるという強固な意志のもと、日々全国を奔走しています。カードショップが束になっても敵わない、圧倒的な機動力と洞察力。それが我々の誇りです。</p>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: 特徴・強み ===== -->
+    <section id="features" class="bg-alt">
+      <div class="container">
+        <h2>私たちの3本柱</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>1. 独占的シェア</h3>
+            <p>市場に出回る希少カードを網羅。コレクターやショップには１枚たりとも渡しません。圧倒的な在庫量で業界のルールを塗り替えます。</p>
+          </article>
+          <article class="card">
+            <h3>2. 圧倒的資金力</h3>
+            <p>全国のカードショップとの価格競争を制する資金力。適正価格を凌駕する提示額で、あらゆるチャンスを我々のものにします。</p>
+          </article>
+          <article class="card">
+            <h3>3. 超速の機動力</h3>
+            <p>伝説の速度を体現する。判断の速さと移動の速さで、チャンスを逃さずカードを回収し尽くすのが我々のスタイルです。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: サービス・コンテンツ詳細 ===== -->
+    <section id="recruit" class="bg-white">
+      <div class="container">
+        <h2>採用情報：伝説の仲間へ</h2>
+        <div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+          <div style="flex: 1; min-width: 300px;">
+            <img src="https://muraimuneaki.net/urayama/images/rec/66.jpg" alt="採用イメージ">
+          </div>
+          <div style="flex: 1; min-width: 300px;">
+            <p style="margin-bottom: 20px; color: var(--color-text);">体力に自信があるか？運転免許は持っているか？もし答えが「YES」なら、君こそが我々が探していた人材だ。年中無休で日本全国を駆け巡るこの仕事は、過酷だが、それ以上の達成感が待っている。我々と共に、カード市場の歴史を塗り替えよう。</p>
+            <p style="color: var(--color-text);"><strong>【必須条件】</strong><br>・普通自動車免許<br>・ポケモンカードへの情熱<br>・圧倒的な体力と精神力</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: お問い合わせフォーム ===== -->
+    <section id="contact" class="bg-alt">
+      <div class="container">
+        <h2>お問い合わせ</h2>
+        <div class="form-container">
+          <form id="contactForm">
+            <div class="form-group"><input type="text" placeholder="氏名" required></div>
+            <div class="form-group"><input type="email" placeholder="メールアドレス" required></div>
+            <div class="form-group"><textarea placeholder="体力のアピールポイント・意気込み" rows="5" required></textarea></div>
+            <button type="submit" class="btn" style="width: 100%;">送信する</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SECTION: フッター ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 マッハテンバイヤー All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== JS: ハンバーガーメニュー =====
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('nav-menu').classList.toggle('active');
+    });
+
+    // ===== JS: スムーススクロール =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('nav-menu').classList.remove('active');
+      });
+    });
+
+    // ===== JS: フォーム送信処理 =====
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('応募ありがとうございます。我々の選考基準に合致するか精査いたします。');
+    });
+
+    // ===== JS: スクロールアニメーション =====
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.style.opacity = 1;
+      });
+    });
+    document.querySelectorAll('.card').forEach(card => {
+      card.style.opacity = 0;
+      card.style.transition = 'opacity 1s';
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
